@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My To-Do List</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <!-- Task Input -->
+        <form id="task-form">
+
+            <input
+                type="text"
+                id="task-input"
+                placeholder="Enter a new task..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="add-btn">
+                Add Task
+            </button>
+
+        </form>
+
+        <!-- Task Counter -->
+        <div class="task-info">
+            <span id="task-count">0 tasks</span>
+            <span id="completed-count">0 completed</span>
+        </div>
+
+        <!-- Task List -->
+        <ul id="task-list">
+        </ul>
+
+        <!-- Empty Message -->
+        <p id="empty-message">
+            No tasks yet. Add your first task!
+        </p>
+
+        <!-- Clear Button -->
+        <button id="clear-btn" type="button">
+            Clear All Tasks
+        </button>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script2.js"></script>
+
+</body>
+</html>
